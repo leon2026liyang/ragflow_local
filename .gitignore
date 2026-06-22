@@ -1,0 +1,12 @@
+.venv-ragflow-qa/
+__pycache__/
+*.pyc
+
+QA_output/
+eval_set/
+
+ragflow-local/.env
+ragflow-local/mineru-output/
+ragflow-local/ragflow-logs/
+
+.DS_Store
